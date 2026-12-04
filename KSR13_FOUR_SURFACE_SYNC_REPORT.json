@@ -1,0 +1,73 @@
+{
+  "schema": "cain42.ksr13.four-surface-sync.v1",
+  "checked_at": "2026-12-04T17:57:50Z",
+  "bundle": "ksr13-true-bounded-rsi-2026-12-01",
+  "seal": "OMEGA-000001618",
+  "seal_verdict": "ALLOWED",
+  "merkle_root": "5e9e03ba10853244e18f3e69d22cd42ad0997c749d3458d5ccdc646682b6c22d",
+  "huggingface_synced": true,
+  "primary_https_passed": 9,
+  "primary_https_total": 9,
+  "probes": [
+    {
+      "url": "https://clawx.click/",
+      "http_status": "200",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "url": "https://clawx.click/ksr13-bounded.html",
+      "http_status": "200",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "url": "https://clawx.click/ksr13-bounded-snapshot.json",
+      "http_status": "200",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "url": "https://clawx.click/evidence/ksr13-true-bounded-rsi-2026-12-01/MANIFEST.json",
+      "http_status": "200",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "url": "https://cainstudio.online/",
+      "http_status": "200",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "url": "https://cainstudio.online/ksr13-bounded.html",
+      "http_status": "200",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "url": "https://cainstudio.online/ksr13-bounded-snapshot.json",
+      "http_status": "200",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "url": "https://mcpgate.online/",
+      "http_status": "200",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "url": "https://mcpgate.online/ksr13-bounded.html",
+      "http_status": "200",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "url": "https://audit.cainstudio.online/",
+      "http_status": "000",
+      "ok": false,
+      "error": "curl: (6) Could not resolve host: audit.cainstudio.online"
+    }
+  ]
+}
